@@ -1,0 +1,21 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Android and Gradle
+**/.gradle/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+
+# Firebase credentials - never upload
+**/serviceAccountKey.json
+
+# Temporary files
+*.log
+.env
